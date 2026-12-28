@@ -3,34 +3,33 @@
   "description": "A theme based on Radix.",
   "private": true,
   "scripts": {
-    "dev": "node ./scripts/mix-glob-compat.js",
-    "watch": "node ./scripts/mix-glob-compat.js watch",
-    "hot": "node ./scripts/mix-glob-compat.js watch --hot",
-    "production": "node ./scripts/mix-glob-compat.js --production"
+    "dev": "webpack --mode development",
+    "watch": "webpack --mode development --watch",
+    "production": "webpack --mode production"
   },
   "devDependencies": {
+    "autoprefixer": "^10.4.21",
     "bootstrap": "^5.3",
     "browser-sync": "^2.27.11",
     "browser-sync-webpack-plugin": "^2.3.0",
+    "css-loader": "^7.1.2",
     "css-vars-ponyfill": "^2.4.7",
     "jquery": "^4.0.0-beta.2",
-    "laravel-mix": "^6.0.39",
+    "mini-css-extract-plugin": "^2.9.2",
     "popper.js": "^1.16.1",
-    "resolve-url-loader": "^5.0.0",
+    "postcss": "^8.5.26",
+    "postcss-loader": "^8.1.1",
     "sass": "^1.44.0",
     "sass-loader": "^12.3.0",
-    "webpack": "^5.105.0"
+    "webpack": "^5.105.0",
+    "webpack-cli": "^6.0.1"
   },
   "overrides": {
-    "axios": "^1.7.4",
-    "css-what": "^8.1.0",
-    "glob": "^14.0.6",
-    "postcss-selector-parser": "^7.1.6",
+    "axios": "^1.22.0",
+    "postcss-selector-parser": "^7.1.8",
+    "semver": "^7.8.6",
     "send": "^0.19.0",
     "serve-static": "^1.16.2",
-    "uuid": "^11.1.1",
-    "webpack-dev-server": "^5.2.6",
-    "websocket-driver": "^0.8.3",
     "ws": "^8.23.0"
   }
 }

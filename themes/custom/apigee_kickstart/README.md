@@ -54,5 +54,5 @@ Add your custom CSS styles in `subtheme/css/subtheme.style.css` and custom scrip
 This theme theme uses [Webpack](https://webpack.js.org) to compile and bundle SASS and JS. **Node.js** and **NPM** are required for using the theme's build script. See NPM's [Downloading and installing Node.js and npm](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm) guide for instructions.
 
 1. Navigate to the root of this theme in your terminal, and install NPM dependencies: `npm install`.
-2. Change the `proxy` variable in `webpack.mix.js`.
+2. Change the `proxy` variable in `webpack.config.js`.
 3. Start the build script, which will compile Sass and watch for changes: `npm run watch`.`
