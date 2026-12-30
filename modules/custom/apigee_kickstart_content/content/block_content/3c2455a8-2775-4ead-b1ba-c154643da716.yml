@@ -21,4 +21,3 @@ default:
     -
       value: "<p>Copyright 2019 | Powered by Apigee and Drupal</p>\r\n"
       format: basic_html
-      summary: ''
